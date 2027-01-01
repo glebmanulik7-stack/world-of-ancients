@@ -1,0 +1,6 @@
+{
+  "appId": "com.worldofancients.game",
+  "appName": "World of Ancients",
+  "webDir": "dist/www",
+  "backgroundColor": "#10161d"
+}
